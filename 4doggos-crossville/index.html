@@ -1,161 +1,40 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
 <title>Mobile Dog Grooming in Crossville, TN | 4Doggos Mobile Dog Grooming</title>
 <meta name="description" content="4Doggos Mobile Dog Grooming: mobile dog grooming in Crossville, TN. Call or text (931) 787-8969.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0b0b0a">
 <meta property="og:title" content="4Doggos Mobile Dog Grooming, Crossville TN">
-<meta property="og:description" content="Mobile dog grooming at your door in Crossville, TN.">
-<meta property="og:image" content="img/seq/still-d.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<meta property="og:description" content="Mobile dog grooming in Crossville, TN.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/seq/d/f001.webp" media="(min-aspect-ratio: 17/20)">
 <link rel="preload" as="image" href="img/seq/m/f001.webp" media="(max-aspect-ratio: 17/20)">
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "LocalBusiness", "additionalType": "https://en.wikipedia.org/wiki/Dog_grooming", "name": "4Doggos Mobile Dog Grooming", "description": "Mobile dog grooming in Crossville, TN. Website preview by Xero Innovation.", "telephone": "+19317878969", "email": "4Doggos.tn@gmail.com", "priceRange": "Prices on request", "address": {"@type": "PostalAddress", "addressLocality": "Crossville", "addressRegion": "TN", "addressCountry": "US"}, "areaServed": [{"@type": "Place", "name": "Crossville"}, {"@type": "Place", "name": "Fairfield Glade"}, {"@type": "Place", "name": "Cumberland County"}]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "4Doggos Mobile Dog Grooming", "description": "Mobile dog grooming in Crossville, TN. Website preview by Xero Innovation.", "telephone": "+19317878969", "email": "4Doggos.tn@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Crossville", "addressRegion": "TN", "addressCountry": "US"}, "areaServed": [{"@type": "Place", "name": "Crossville"}, {"@type": "Place", "name": "Fairfield Glade"}, {"@type": "Place", "name": "Cumberland County"}]}</script>
 <style>
-/* Option 2 · Bold & imagery-heavy
-   Taste Skill deal: hero film (full-bleed), palette putty-black base with a signal-yellow accent (bold brief override), type Archivo (width axis).
-   Motion tokens: Emil Kowalski (animate skill). */
-:root{
-  --ink:#0b0b0a; --paper:#efece6; --muted:#a9a59c; --line:#2a2926; --accent:#f5c518;
-  --sans:"Archivo", "Helvetica Neue", Arial, sans-serif;
-  --ease-out:cubic-bezier(0.23,1,0.32,1);
-  --pad:clamp(20px,4vw,56px);
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ink);color:var(--paper);font:400 1.0625rem/1.6 var(--sans);font-variation-settings:"wdth" 100}
-img,video{display:block;max-width:100%}
+
+/* Motion (Emil Kowalski rules): ease-out, transform/opacity only, short, hover gated, reduced-motion safe */
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1)}
+[data-enter]>*{opacity:0;transform:translate3d(0,12px,0);animation:enter 520ms var(--ease-out) forwards}
+[data-enter]>*:nth-child(2){animation-delay:70ms}[data-enter]>*:nth-child(3){animation-delay:140ms}[data-enter]>*:nth-child(4){animation-delay:210ms}[data-enter]>*:nth-child(5){animation-delay:280ms}
+@keyframes enter{to{opacity:1;transform:none}}
+.btn{transition:transform 140ms var(--ease-out),background-color 200ms ease,color 200ms ease,border-color 200ms ease}
+.btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.lift{transition:transform 260ms var(--ease-out)}.lift:hover{transform:translate3d(0,-3px,0)}}
+@media (prefers-reduced-motion: reduce){[data-enter]>*{animation:fadeonly 300ms ease forwards;transform:none}@keyframes fadeonly{to{opacity:1}}.lift,.lift:hover{transform:none}}
+img{max-width:100%;height:auto;display:block}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0}
+h1,h2,h3{text-wrap:balance}
+.wrap,.col{padding-left:clamp(20px,4vw,48px)!important;padding-right:clamp(20px,4vw,48px)!important}
 a{color:inherit}
-.skip{position:absolute;left:16px;top:-60px;background:var(--accent);color:var(--ink);padding:10px 14px;z-index:50;font-weight:700}
-.skip:focus{top:12px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.display{font-weight:800;font-stretch:72%;font-variation-settings:"wdth" 72;text-transform:uppercase;letter-spacing:-.01em;line-height:.9;margin:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-/* nav over hero */
-header{position:absolute;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px var(--pad)}
-.brand{font-weight:900;font-variation-settings:"wdth" 110;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;font-size:1.05rem}
-.brand i{font-style:normal;color:var(--accent)}
-header nav{display:flex;gap:28px;align-items:center;font-weight:600;font-size:.9375rem}
-header nav a:not(.pill){text-decoration:none;opacity:.85;transition:opacity 200ms ease}
-@media (hover:hover) and (pointer:fine){header nav a:not(.pill):hover{opacity:1}}
-.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--accent);color:var(--ink);font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.03em;font-size:.875rem;transition:transform 140ms var(--ease-out),background-color 200ms ease}
-.pill:active{transform:scale(.97)}
-@media (hover:hover) and (pointer:fine){.pill:hover{background:#ffd84a}}
-.pill.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 2px var(--paper)}
-@media (hover:hover) and (pointer:fine){.pill.ghost:hover{background:var(--paper);color:var(--ink)}}
-
-/* hero */
-.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,.78) 0%,rgba(11,11,10,.35) 16%,rgba(11,11,10,0) 30%,rgba(11,11,10,0) 45%,rgba(11,11,10,.88) 100%)}
-.hero-copy{position:relative;z-index:2;padding:0 var(--pad) clamp(28px,5vw,64px);width:100%}
-.hero h1{font-size:clamp(3.5rem,1rem + 10.5vw,11rem);max-width:12ch}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero-row{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between;margin-top:28px}
-.hero-row p{margin:0;max-width:40ch;font-size:1.1875rem;font-weight:500}
-.hero-row .btns{display:flex;gap:12px;flex-wrap:wrap}
-.vctl{position:absolute;z-index:3;right:var(--pad);top:88px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(239,236,230,.18);color:var(--paper);backdrop-filter:blur(6px);cursor:pointer;display:grid;place-items:center;transition:transform 140ms var(--ease-out),background-color 200ms ease}
-.vctl:active{transform:scale(.94)}
-.vctl svg{width:16px;height:16px;fill:currentColor}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-@keyframes fade{from{opacity:0}}
-[data-enter]>*{animation:rise 800ms var(--ease-out) both}
-[data-enter]>*:nth-child(2){animation-delay:80ms}
-
-/* strip */
-.strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.strip div{padding:28px var(--pad);border-right:1px solid var(--line)}
-.strip div:last-child{border-right:0}
-.strip b{display:block;font-size:clamp(2rem,1.2rem + 2vw,3.25rem);font-weight:800;font-variation-settings:"wdth" 72;line-height:1;color:var(--accent);text-transform:uppercase}
-.strip span{color:var(--muted);font-size:.9375rem}
-
-/* services: big rows with photo */
-section{padding:clamp(72px,10vw,140px) var(--pad)}
-.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.8125rem;color:var(--accent);margin:0 0 18px}
-h2.display{font-size:clamp(2.75rem,1rem + 6vw,6.5rem)}
-.svc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);margin-top:56px;align-items:start}
-.svc-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--paper)}
-.svc-list li{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;padding:22px 0;border-bottom:1px solid var(--line)}
-.svc-list .n{font-weight:800;color:var(--accent);font-variation-settings:"wdth" 72;font-size:1.5rem;line-height:1.1}
-.svc-list h3{margin:0;font-size:1.5rem;font-weight:800;font-variation-settings:"wdth" 80;text-transform:uppercase;line-height:1.1}
-.svc-list p{grid-column:2;margin:0;color:var(--muted)}
-.svc-photo{position:sticky;top:24px;overflow:hidden;aspect-ratio:4/5}
-.svc-photo img{width:100%;height:100%;object-fit:cover;transition:transform 700ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){.svc-photo:hover img{transform:scale(1.03)}}
-.quote-note{margin-top:28px;font-weight:600}
-
-/* full-bleed duo */
-.bleed{display:grid;grid-template-columns:1.25fr 1fr;gap:4px;padding:0}
-.bleed figure{margin:0;position:relative;overflow:hidden;min-height:72vh}
-.bleed img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 700ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){.bleed figure:hover img{transform:scale(1.025)}}
-
-/* about on paper */
-.about{background:var(--paper);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
-.about .kicker{color:#7a5f00}
-.about p{font-size:1.1875rem;max-width:46ch}
-.about .ph{aspect-ratio:3/4;overflow:hidden}
-.about .ph img{width:100%;height:100%;object-fit:cover}
-.about ol{padding:0;margin:28px 0 0;list-style:none;counter-reset:s}
-.about li{padding:14px 0;border-top:2px solid var(--ink);font-weight:600;display:flex;gap:16px}
-.about li::before{counter-increment:s;content:counter(s);font-weight:900;font-variation-settings:"wdth" 72}
-
-/* reviews */
-.reviews{position:relative;overflow:hidden}
-.rev-bg{position:absolute;inset:0;z-index:0}
-.rev-bg img{width:100%;height:100%;object-fit:cover;opacity:.28}
-.reviews>*:not(.rev-bg){position:relative;z-index:1}
-.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:48px}
-.rev-grid figure{margin:0;background:rgba(11,11,10,.82);padding:32px;border-top:4px solid var(--accent)}
-.rev-grid blockquote{margin:0;font-size:1.25rem;font-weight:600;line-height:1.4}
-.rev-grid figcaption{margin-top:20px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:.8125rem;font-weight:700}
-.badge{display:inline-flex;gap:10px;align-items:center;margin-top:20px;font-weight:700}
-.badge .st{color:var(--accent);letter-spacing:2px}
-.tag{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--paper);color:var(--paper);background:rgba(11,11,10,.6);padding:3px 8px}
-
-/* area */
-.area{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
-.towns{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
-.towns li{border:2px solid var(--paper);padding:10px 16px;font-weight:700;text-transform:uppercase;font-size:.9375rem}
-.map{aspect-ratio:4/3;border:2px solid var(--paper);overflow:hidden}
-.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
-
-/* closing CTA */
-.close{background:var(--accent);color:var(--ink);text-align:left}
-.close h2{font-size:clamp(3rem,1rem + 8vw,9rem)}
-.close a.big{display:inline-block;margin-top:28px;font-weight:900;font-variation-settings:"wdth" 72;font-size:clamp(2rem,1rem + 4vw,4.5rem);text-decoration:none;border-bottom:6px solid var(--ink);line-height:1.1;transition:transform 140ms var(--ease-out)}
-.close a.big:active{transform:scale(.98)}
-.close p{font-size:1.1875rem;font-weight:600;max-width:44ch}
-.close .pill{background:var(--ink);color:var(--accent);margin-top:28px}
-
-footer{padding:40px var(--pad);display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;color:var(--muted);font-size:.875rem}
-footer p{margin:0}
-
-@media (max-width:900px){
-  header nav a:not(.pill){display:none}
-  .strip{grid-template-columns:1fr 1fr}
-  .strip div:nth-child(2){border-right:0}
-  .strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .svc,.about,.area,.rev-grid,.bleed{grid-template-columns:1fr}
-  .svc-photo{position:relative;top:0;aspect-ratio:4/3}
-  .bleed figure{min-height:56vh}
-  .hero-row .btns{width:100%}
-  .hero-row .pill{flex:1 1 auto;justify-content:center}
-  .vctl{top:78px}
-}
-@media (prefers-reduced-motion:reduce){
-  [data-enter]>*{animation-name:fade}
-  .svc-photo img,.bleed img{transition:none}
-}
-.map:focus-within{outline:2px solid var(--accent);outline-offset:3px}
-/* scroll film hero */
 /* Scroll-scrubbed film hero (shared). Motion: Emil Kowalski rules: transform/opacity only, ease-out, no layout animation. */
 section.seq{padding:0;margin:0;border:none;border-top:none}
 .seq{position:relative;height:var(--seq-h,460vh);color:#fff}
@@ -198,123 +77,81 @@ html.has-cdot input,html.has-cdot textarea,html.has-cdot select{cursor:auto}
 .seq-eyebrow{text-wrap:balance;max-width:calc(100% - 40px)}
 p,li,blockquote,figcaption{text-wrap:pretty}
 
-.seq{--seq-accent:var(--accent);--seq-ui-font:var(--sans);--seq-measure:11ch;--seq-y:clamp(48px,9vh,96px)}
-.seq-cap{font-weight:800;font-variation-settings:"wdth" 72;text-transform:uppercase;font-size:clamp(3rem,1rem + 7vw,8rem);line-height:.88;letter-spacing:-.01em;color:#fff;padding-top:20px}
-.seq-cap::before{content:"";position:absolute;left:0;top:0;width:56px;height:5px;background:var(--accent)}
-.seq-intro{position:absolute;z-index:4;left:0;right:0;bottom:0;padding:0 var(--pad) clamp(28px,5vw,64px)}
-.seq-intro h1{font-size:clamp(3.5rem,1rem + 10.5vw,11rem);max-width:12ch}
-.seq-intro h1 em{font-style:normal;color:var(--accent)}
+
+:root{--forest:#24392b;--barn:#9b3b26;--kraft:#e8dcc4;--kraft2:#dccdb0;--ink:#2a241c;--muted:#5d5244;--seq-accent:#e0b062;--seq-ui-font:'Lora',serif}
+body{background:var(--kraft);color:var(--ink);font:400 1.06rem/1.7 'Lora',Georgia,serif;background-image:radial-gradient(rgba(90,70,40,.06) 1px,transparent 1px);background-size:6px 6px}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+body>header{position:sticky;top:0;z-index:20;background:var(--forest);color:#f2e8d4;border-bottom:2px dashed #e0b062}
+.bar{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font-family:'Alfa Slab One';font-size:1.4rem;text-decoration:none}
+.bar nav{display:flex;gap:22px;align-items:center;font-size:.95rem}.bar nav a{text-decoration:none}
+.btn{display:inline-block;padding:12px 22px;font-family:'Alfa Slab One';font-size:.95rem;text-decoration:none;border:2px solid currentColor;border-radius:4px}
+.btn-b{background:var(--barn);color:#fff;border-color:var(--barn)}.btn-f{color:var(--forest)}
+@media (hover:hover) and (pointer:fine){.btn-b:hover{background:#86311f}.btn-f:hover{background:var(--forest);color:var(--kraft)}}
+.seq-cap{font-family:'Alfa Slab One';font-size:clamp(2.2rem,5.6vw,4.6rem);line-height:1.02;--seq-measure:13ch}
+.seq-eyebrow{position:absolute;z-index:3;left:clamp(20px,5vw,72px);top:92px;margin:0;font:italic 500 1rem/1.45 'Lora'}
+.head{padding:clamp(80px,10vw,130px) 0 50px;display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+.head h1{font-size:clamp(2.8rem,6.6vw,5.4rem);color:var(--forest)}
+.head p{font-size:1.15rem;color:var(--muted);margin:22px 0 28px;max-width:50ch}
+.head .acts{display:flex;gap:12px;flex-wrap:wrap}
+.badge{justify-self:end;width:200px;height:200px;border-radius:50%;border:3px double var(--barn);display:grid;place-items:center;text-align:center;color:var(--barn);transform:rotate(-8deg);padding:20px;line-height:1.35}
+.badge b{font-family:'Alfa Slab One';font-size:1.25rem;line-height:1.3;display:block}.badge span{font-size:.85rem}
+.owners{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:40px 0 80px}
+.owner{background:#f6efe0;border:2px dashed var(--muted);border-radius:6px;padding:30px;outline:6px solid #f6efe0}
+.owner h3{font-size:1.7rem;color:var(--barn);margin-bottom:8px}.owner p{margin:0;color:var(--muted)}
+.truck{background:var(--forest);color:#efe5cf;padding:clamp(80px,10vw,120px) 0}
+.truck .g{display:grid;grid-template-columns:7fr 5fr;gap:44px;align-items:center}
+.truck img{width:100%;aspect-ratio:16/10;object-fit:cover;border:8px solid #f6efe0}
+.truck h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin-bottom:16px}.truck p{color:#cfc5ad}
+.notes{padding:clamp(80px,10vw,130px) 0}
+.notes h2{font-size:clamp(2.2rem,4.6vw,3.4rem);color:var(--forest);margin-bottom:40px}
+.ns{display:grid;grid-template-columns:3fr 2fr;gap:34px;align-items:start}
+.ns figure{margin:0;background:#fffdf6;padding:30px 32px;box-shadow:0 12px 26px rgba(42,36,28,.16)}
+.ns figure:first-child{transform:rotate(-1deg)}.ns figure:last-child{transform:rotate(1.4deg);margin-top:30px}
+.ns blockquote{margin:0;font-style:italic;font-size:1.2rem;line-height:32px}.ns figcaption{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.signs{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0;margin:26px 0 0}
+.signs li{background:#1f6b3a;color:#fff;font-family:'Alfa Slab One';padding:14px 22px;border-radius:8px;border:3px solid #fff;outline:2px solid #1f6b3a;font-size:1.15rem}
+.areas{padding-bottom:clamp(80px,10vw,120px)}.areas h2{font-size:clamp(2rem,4vw,3rem);color:var(--forest)}.areas p{color:var(--muted)}
+.end{background:var(--barn);color:#fff;padding:clamp(70px,9vw,110px) 0;text-align:center}
+.end h2{font-size:clamp(2.2rem,5vw,3.8rem)}.end p{color:#f6dcd2}.end .btn{background:#fff;color:var(--barn);border-color:#fff;margin:6px}
+footer{padding:34px 0 60px;font-size:.84rem;color:var(--muted)}footer p{margin:6px 0}
+@media (max-width:860px){.head,.owners,.truck .g,.ns{grid-template-columns:1fr}.badge{justify-self:start}.bar nav a.l{display:none}.ns figure{transform:none!important;margin-top:0!important}}
+
 </style>
 </head>
 <body>
-<!-- Taste Skill plan · kind: service · deal: hero film (full-bleed), type Archivo with width axis; dark ground and loop are a brief override (Bold direction) -->
-<a class="skip" href="#main">Skip to content</a>
-<header>
-  <a class="brand" href="#top">4Doggos</a>
-  <nav aria-label="Main">
-    <a href="#services">Services</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#area">Area</a>
-    <a class="pill" href="tel:+19317878969">Call now</a>
-  </nav>
-</header>
-<main id="main">
-  <section class="seq" id="top" aria-label="Short film: a mobile grooming van pulls up and a doodle gets groomed inside" data-frames="145" data-d="img/seq/d/" data-m="img/seq/m/">
+<header><div class="wrap bar"><a class="brand" href="#top">4Doggos</a><nav aria-label="Sections"><a class="l" href="#owners">Josh &amp; Kayla</a><a class="l" href="#reviews">Reviews</a><a class="btn btn-b" href="tel:+19317878969">Call</a></nav></div></header>
+<main>
+  <section class="seq" id="top" aria-label="Short film: foggy Cumberland Plateau hills, a plain grooming truck parks by a farmhouse and a shy hound mix is led inside" data-frames="145" data-d="img/seq/d/" data-m="img/seq/m/">
     <div class="seq-stage">
-      <picture class="seq-poster"><source media="(max-aspect-ratio: 17/20)" srcset="img/seq/m/f001.webp" width="720" height="1310"><img src="img/seq/d/f001.webp" width="1280" height="704" alt="" fetchpriority="high"></picture>
-      <picture class="seq-still"><source media="(max-aspect-ratio: 17/20)" srcset="img/seq/still-m.webp" width="720" height="1310"><img src="img/seq/still-d.webp" width="1280" height="704" loading="lazy" alt="A freshly groomed doodle in a red bandana on a grooming table"></picture>
+      <picture class="seq-poster"><source media="(max-aspect-ratio: 17/20)" srcset="img/seq/m/f001.webp" width="720" height="1280"><img src="img/seq/d/f001.webp" width="1280" height="704" alt="" fetchpriority="high"></picture>
+      <picture class="seq-still"><source media="(max-aspect-ratio: 17/20)" srcset="img/seq/still-m.webp" width="720" height="1280"><img src="img/seq/still-d.webp" width="1280" height="704" loading="lazy" alt="A shy hound mix relaxing inside a grooming truck"></picture>
       <canvas aria-hidden="true"></canvas>
       <div class="seq-shade" aria-hidden="true"></div>
-  <div class="seq-intro" data-at="0,.09" data-enter>
-        <h1 class="display">4Doggos <em>comes</em> to you.</h1>
-        <div class="hero-row">
-          <p>Mobile dog grooming in Crossville, TN. Your dog is groomed at your door: no car ride, no kennel, no waiting room.</p>
-          <div class="btns">
-            <a class="pill" href="#book">Book a groom</a>
-            <a class="pill ghost" href="tel:+19317878969">(931) 787-8969</a>
-          </div>
-        </div>
-      </div>
+      <p class="seq-eyebrow" data-at="0,.12">4Doggos Mobile Dog Grooming · Crossville, Tennessee</p>
       <ol class="seq-caps">
-      <li class="seq-cap" data-at="0.12,0.24">4Doggos comes to you.</li>
-      <li class="seq-cap" data-at="0.28,0.4">A grooming truck in your driveway.</li>
-      <li class="seq-cap" data-at="0.44,0.56">Bathed, dried, fluffed.</li>
-      <li class="seq-cap" data-at="0.6,0.78">Good with all breeds.</li>
-      <li class="seq-cap" data-at="0.82,1">Even shy dogs relax.</li>
+      <li class="seq-cap" data-at="0,0.18">4Doggos comes to you.</li>
+      <li class="seq-cap" data-at="0.22,0.36">Josh and Kayla bring the truck.</li>
+      <li class="seq-cap" data-at="0.4,0.54">Good with all breeds.</li>
+      <li class="seq-cap" data-at="0.58,0.78">Even shy dogs relax.</li>
+      <li class="seq-cap" data-at="0.82,1">Crossville and Fairfield Glade.</li>
       </ol>
-
+      <span class="seq-cue" data-at="0,.04" aria-hidden="true"><i></i>Scroll</span>
       <div class="seq-bar" aria-hidden="true"><i></i></div>
     </div>
   </section>
-
-  <div class="strip" aria-label="Key facts">
-    <div><b>8</b><span>Nextdoor recommendations</span></div>
-    <div><b>2023 &amp; 2024</b><span>Neighborhood Favorite</span></div>
-    <div><b>3 areas</b><span>covered, we come to you</span></div>
-  </div>
-
-  <section id="services" aria-labelledby="services-h">
-    <h2 class="display" id="services-h">Grooming,<br>at your door.</h2>
-    <div class="svc">
-      <ul class="svc-list">
-        <li><span class="n">01</span><h3>Full groom</h3><p>Bath, haircut, nails and ears.</p></li>
-        <li><span class="n">02</span><h3>Bath &amp; brush</h3><p>Shampoo, dry and brush-out.</p></li>
-        <li><span class="n">03</span><h3>Nails &amp; tidy-ups</h3><p>Quick visits between full grooms.</p></li>
-      </ul>
-      <div class="svc-photo"><img src="img/px-19145894-800.webp" srcset="img/px-19145894-800.webp 800w, img/px-19145894-1600.webp 1600w" sizes="(min-width:900px) 46vw, 100vw" width="800" height="534" loading="lazy" alt="A groomer brushing out a large grey poodle's coat"></div>
-    </div>
-    <p class="quote-note">Typical services shown for this preview. Call or text (931) 787-8969 for the full list and a price for your dog.</p>
-  </section>
-
-  <div class="bleed" aria-label="Grooming photos">
-    <figure><img src="img/px-30769359-800.webp" srcset="img/px-30769359-800.webp 800w, img/px-30769359-1600.webp 1600w" sizes="(min-width:900px) 56vw, 100vw" width="800" height="1200" loading="lazy" alt="A Siberian Husky waiting calmly inside a mobile grooming van"></figure>
-    <figure><img src="img/px-6131165-800.webp" srcset="img/px-6131165-800.webp 800w, img/px-6131165-1600.webp 1600w" sizes="(min-width:900px) 44vw, 100vw" width="800" height="1200" loading="lazy" alt="A Yorkshire Terrier being rinsed with a shower head"></figure>
-  </div>
-
-  <section class="about" id="about" aria-labelledby="about-h">
-    <div class="ph"><img src="img/px-6131579-800.webp" srcset="img/px-6131579-800.webp 800w, img/px-6131579-1600.webp 1600w" sizes="(min-width:900px) 46vw, 100vw" width="800" height="1200" loading="lazy" alt="A groomer scissor-trimming a Yorkshire Terrier while its owner watches"></div>
-    <div>
-      <h2 class="display" id="about-h">Josh and Kayla bring the truck.</h2>
-      <p>4Doggos is run by Josh and Kayla Chastain. They come to your home and take your dog out to their well equipped grooming truck, so even dogs who are afraid of strangers can relax.</p>
-      <ol>
-        <li>Call or text (931) 787-8969 and tell us about your dog.</li>
-        <li>We agree a time and a price.</li>
-        <li>Your dog is groomed parked right outside.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="reviews" id="reviews" aria-labelledby="reviews-h">
-    <div class="rev-bg"><img src="img/px-8498859-800.webp" srcset="img/px-8498859-800.webp 800w, img/px-8498859-1600.webp 1600w" sizes="100vw" width="800" height="1200" loading="lazy" alt=""></div>
-    <h2 class="display" id="reviews-h">Owners talk.</h2>
-    <p style="margin:12px 0 0;color:var(--muted)">Real recommendations from neighbors on Nextdoor.</p>
-    <div class="badge">Nextdoor Neighborhood Favorite 2023 and 2024</div>
-    <div class="rev-grid">
-      <figure><blockquote>“They are sweet, delightful and very good groomers. Lexie is afraid of strangers, but took to them immediately. So handy to have them come to our home and take her out to their well equipped grooming truck.”</blockquote><figcaption>P. P. · Crossville · on Nextdoor</figcaption></figure>
-        <figure><blockquote>“They come to your house, very good with all breeds, been using them for a long time.”</blockquote><figcaption>L. E. · Crossville · on Nextdoor</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="area" id="area" aria-labelledby="area-h">
-    <div>
-      <h2 class="display" id="area-h">Crossville and around.</h2>
-      <ul class="towns"><li>Crossville</li><li>Fairfield Glade</li><li>Cumberland County</li></ul>
-    </div>
-    <div class="map"><iframe title="Map of the Crossville, TN area" src="https://maps.google.com/maps?q=Crossville%2C+TN&amp;z=10&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-  </section>
-
-  <section class="close" id="book" aria-labelledby="book-h">
-    <h2 class="display" id="book-h">Book 4Doggos.</h2>
-    <p>Call or text with your dog's breed and size to get a price and a time.</p>
-    <a class="big" href="tel:+19317878969">(931) 787-8969</a><br>
-    <a class="pill" href="mailto:4Doggos.tn@gmail.com?subject=Grooming%20booking">Email 4Doggos</a>
-  </section>
+  <section class="wrap head"><div data-enter><h1>Mobile dog grooming on the Plateau.</h1><p>4Doggos is run by Josh and Kayla Chastain. They come to your home and take your dog out to their well equipped grooming truck, so even dogs who are afraid of strangers can relax.</p><div class="acts"><a class="btn btn-b" href="tel:+19317878969">Call (931) 787-8969</a><a class="btn btn-f" href="sms:+19317878969">Send a text</a></div></div>
+    <div class="badge"><div><b>Neighborhood Favorite</b><span>Nextdoor · 2023 &amp; 2024</span></div></div></section>
+  <section class="wrap owners" id="owners"><h2 class="sr">Meet Josh and Kayla</h2><div class="owner"><h3>Josh</h3><p>Half of the team behind 4Doggos. Comes to your home with the grooming truck, ready to work.</p></div><div class="owner"><h3>Kayla</h3><p>The other half. Neighbors say even dogs who are afraid of strangers take to the two of them.</p></div></section>
+  <section class="truck"><div class="wrap g"><img class="" src="img/shot-1.webp" width="1280" height="704" alt="A shy hound mix being petted inside a grooming truck" loading="lazy" decoding="async"><div><h2>The truck comes to your driveway.</h2><p>They take your dog out to their well-equipped grooming truck, groom them, and bring them back. No drive into town, no kennel. Prices on request: call or text for a quote.</p></div></div></section>
+  <section class="wrap notes" id="reviews"><h2>Notes from neighbors</h2><div class="ns">
+    <figure><blockquote>“They are sweet, delightful and very good groomers. Lexie is afraid of strangers, but took to them immediately. So handy to have them come to our home and take her out to their well equipped grooming truck.”</blockquote><figcaption>P. P., Crossville · Nextdoor</figcaption></figure>
+    <figure><blockquote>“They come to your house, very good with all breeds, been using them for a long time.”</blockquote><figcaption>L. E., Crossville · Nextdoor</figcaption></figure></div></section>
+  <section class="wrap areas"><h2>Where 4Doggos goes</h2><ul class="signs"><li>Crossville</li><li>Fairfield Glade</li><li>Cumberland County</li></ul><p style="margin-top:22px">Not sure you’re on the route? Call or text and ask.</p></section>
+  <section class="end"><div class="wrap"><h2>Book Josh and Kayla.</h2><p>Call or text (931) 787-8969 · <a href="mailto:4Doggos.tn@gmail.com?subject=Grooming%20appointment">4Doggos.tn@gmail.com</a></p><a class="btn" href="tel:+19317878969">Call</a><a class="btn" href="sms:+19317878969">Text</a></div></section>
 </main>
-<footer>
-  <p>4Doggos Mobile Dog Grooming · Crossville, TN · <a href="tel:+19317878969">(931) 787-8969</a></p>
-  <p>Website preview built by Xero Innovation for 4Doggos Mobile Dog Grooming. It shows what your site could look like. It is not your official website.</p>
-  <p>Reviews quoted from public Nextdoor recommendations. Photos: Pexels stock. Opening film: AI-generated footage.</p>
-</footer>
+<footer><div class="wrap"><p>4Doggos Mobile Dog Grooming · Crossville, TN</p><p>Website preview built by Xero Innovation for 4Doggos Mobile Dog Grooming. It shows what your site could look like. It is not your official website.</p><p>Reviews quoted from public Nextdoor recommendations. Film and film stills: AI-generated footage.</p></div></footer>
 <script>
 /* Scroll-scrubbed frame sequence + dot cursor (shared). */
 (function(){
